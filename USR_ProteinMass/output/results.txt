@@ -1,0 +1,21 @@
+PROTEIN MASS TESTS
+Input 'SKADYEK' -> 821.39192 Da
+Input 'skadyek' -> 821.39192 Da
+Input 'SKAD1EK' -> Error - invalid symbol '1' at position 5 Only 20 standard amino acids are allowed
+Input 'SKAXEK' -> Error - invalid symbol 'X' at position 4 Only 20 standard amino acids are allowed
+Input '' -> Error - input sequence is empty
+
+COMBINATORICS
+20^5 = 3,200,000
+20^10 = 10,240,000,000,000
+
+PROBABILITY AND SIMULATION
+Parameters -> length n = 100, trials = 10000
+Theoretical E[X] = 118.80572
+Theoretical Var(X) = 903.62683
+Theoretical E[M] = 11880.57160
+Theoretical Var(M) = 90362.68289
+Simulation mean = 11883.26339
+Simulation var = 90065.58502
+|Mean diff| = 2.69179
+|Variance diff| = 297.09786
