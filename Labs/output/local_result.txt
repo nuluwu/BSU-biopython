@@ -1,0 +1,4 @@
+156 CCATCTCCTGGGACA
+    |||||||||||||||
+  1 CCATCTCCTGGGACA
+  Score=30

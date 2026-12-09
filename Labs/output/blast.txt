@@ -1,0 +1,30 @@
+Sequence: pdb|9JCO|B Chain B, Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 [Homo sapiens]
+Length: 518, E-value: 0.0, Score: 1817.0
+
+Sequence: pdb|9VUS|D Chain D, Fusion protein,Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1,Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1,Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 [Homo sapiens]
+Length: 609, E-value: 0.0, Score: 1816.0
+
+Sequence: pdb|9MZG|B Chain B, Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 [Homo sapiens]
+Length: 530, E-value: 0.0, Score: 1800.0
+
+Sequence: pdb|8JBF|D Chain D, Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 [Rattus norvegicus]
+Length: 377, E-value: 0.0, Score: 1794.0
+
+Sequence: ref|NP_997774.1| guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 [Danio rerio]
+Length: 340, E-value: 0.0, Score: 1786.0
+
+Sequence: ref|NP_001233630.1| guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 [Cricetulus griseus]
+Length: 340, E-value: 0.0, Score: 1782.0
+
+Sequence: gb|KAM7235001.1| hypothetical protein CapIbe_013821 [Capra ibex]
+Length: 372, E-value: 0.0, Score: 1759.0
+
+Sequence: gb|XDV48349.1| hypothetical protein PO909_017772 [Leuciscus waleckii]
+Length: 406, E-value: 0.0, Score: 1751.0
+
+Sequence: ref|XP_089390468.1| guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-1 isoform X1 [Sceloporus occidentalis]
+Length: 380, E-value: 0.0, Score: 1715.0
+
+Sequence: ref|XP_074839104.1| guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-2 [Carettochelys insculpta]
+Length: 451, E-value: 0.0, Score: 1713.0
+
